@@ -8,15 +8,9 @@ Software engineer building full-stack products and the infrastructure they run o
 
 ### Selected work
 
-- **[triage-app](https://github.com/kisio/triage-app)** — offline-first paramedic triage intake app that never loses data when connectivity drops. React Native, TypeScript, Redux Toolkit.
-- **[miniature-sys](https://github.com/kisio/miniature-sys)** — Flask service containerized with Docker and deployed to Kubernetes with Terraform. Infrastructure as code end to end.
-- **[LaraCars](https://github.com/kisio/LaraCars)** — car listing platform built with Laravel, Alpine.js and Tailwind.
-- **[server-perf](https://github.com/kisio/server-perf)** — one-command Bash script for Linux server performance stats.
-
-### Currently building
-
-- **Crossite AI** — children's reading platform: AI avatars read digitized books aloud and answer questions grounded in the text. Next.js, FastAPI, Supabase. Private — happy to demo.
-- **MaaLingo** — community-built vocabulary library for Maa, the language of the Maasai. Next.js + shadcn/ui, FastAPI, Supabase. Private — happy to demo.
+- **Crossite AI** — children's reading platform where AI avatars read digitized books aloud and answer questions grounded in the text. End to end: Next.js web client, TypeScript orchestrator, Python ingestion pipeline, Supabase Postgres, Cognito auth and Pinecone retrieval. Private — demo on request.
+- **MaaLingo** — community-built vocabulary library for Maa, the language of the Maasai, with AI translation, tutor chat, spaced-repetition flashcards and a reviewer workspace. End to end: Next.js 16 front end, FastAPI backend, Supabase with row-level security and an OCR ingestion pipeline. Private — demo on request.
+- **[LaraCars](https://github.com/kisio/LaraCars)** — car listing marketplace with authentication, listing CRUD and image uploads, search and tags, and a seller dashboard. End to end: Laravel, Alpine.js, Tailwind and MySQL.
 
 ### Stack
 
