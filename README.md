@@ -24,5 +24,6 @@ Software engineer building full-stack products and the infrastructure they run o
 
 <p>
   <a href="https://www.linkedin.com/in/derrick-selempo-kisio/"><img src="https://img.shields.io/badge/LinkedIn-Derrick%20Kisio-238636?style=flat-square&logo=linkedin&logoColor=3FB950&labelColor=0D1117" alt="LinkedIn"></a>
+  <a href="https://kisio.github.io/derrick-portfolio/"><img src="https://img.shields.io/badge/Live%20Site-Portfolio-238636?style=flat-square&logo=githubpages&logoColor=3FB950&labelColor=0D1117" alt="Live Site"></a>
   <a href="mailto:derrick.kisio@gmail.com"><img src="https://img.shields.io/badge/Email-derrick.kisio%40gmail.com-238636?style=flat-square&logo=gmail&logoColor=3FB950&labelColor=0D1117" alt="Email"></a>
 </p>
